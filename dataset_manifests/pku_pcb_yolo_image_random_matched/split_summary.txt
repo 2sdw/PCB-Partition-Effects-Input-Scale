@@ -1,0 +1,81 @@
+{
+  "design": "deterministic image-level random control matched to the canonical board-grouped subset",
+  "seed": 20260728,
+  "total_images": 7423,
+  "target_counts": {
+    "train": 6360,
+    "val": 535,
+    "test": 528
+  },
+  "splits": {
+    "train": {
+      "images": 6360,
+      "source_board_groups": {
+        "light_01": 811,
+        "light_04": 1460,
+        "light_05": 800,
+        "light_06": 225,
+        "light_07": 210,
+        "light_08": 244,
+        "light_09": 907,
+        "light_10": 475,
+        "light_11": 982,
+        "light_12": 246
+      },
+      "class_image_counts": {
+        "missing_hole": 1128,
+        "mouse_bite": 1102,
+        "open_circuit": 1024,
+        "short": 1004,
+        "spur": 1056,
+        "spurious_copper": 1046
+      }
+    },
+    "val": {
+      "images": 535,
+      "source_board_groups": {
+        "light_01": 68,
+        "light_04": 125,
+        "light_05": 62,
+        "light_06": 17,
+        "light_07": 21,
+        "light_08": 21,
+        "light_09": 76,
+        "light_10": 41,
+        "light_11": 89,
+        "light_12": 15
+      },
+      "class_image_counts": {
+        "missing_hole": 86,
+        "mouse_bite": 92,
+        "open_circuit": 92,
+        "short": 80,
+        "spur": 93,
+        "spurious_copper": 92
+      }
+    },
+    "test": {
+      "images": 528,
+      "source_board_groups": {
+        "light_01": 73,
+        "light_04": 115,
+        "light_05": 78,
+        "light_06": 12,
+        "light_07": 24,
+        "light_08": 16,
+        "light_09": 73,
+        "light_10": 56,
+        "light_11": 69,
+        "light_12": 12
+      },
+      "class_image_counts": {
+        "missing_hole": 90,
+        "mouse_bite": 100,
+        "open_circuit": 82,
+        "short": 81,
+        "spur": 69,
+        "spurious_copper": 106
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+PKU BOARD-INDEPENDENT SPLIT
+========================================================================
+Source records: 10668
+Boards train: light_01, light_04, light_05, light_09, light_10, light_11
+Boards val  : light_06, light_08
+Boards test : light_07, light_12
+Target images train/val/test: 6360/535/528
+Exact duplicate groups quarantined: 16
+Conflicting duplicate groups: 16
+Evaluation policy: canonical crops only
+Dataset YAML: /root/autodl-tmp/pku_pcb_yolo_board_grouped/data.yaml
+Manifest: /root/autodl-tmp/pku_pcb_yolo_board_grouped/group_manifest.csv

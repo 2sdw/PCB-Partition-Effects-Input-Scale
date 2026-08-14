@@ -1,0 +1,71 @@
+{
+  "source_dataset": "/root/autodl-tmp/pku_pcb_yolo",
+  "target_dataset": "/root/autodl-tmp/pku_pcb_yolo_board_grouped",
+  "split_seed": 20260722,
+  "board_assignment": {
+    "train": [
+      "light_01",
+      "light_04",
+      "light_05",
+      "light_09",
+      "light_10",
+      "light_11"
+    ],
+    "val": [
+      "light_06",
+      "light_08"
+    ],
+    "test": [
+      "light_07",
+      "light_12"
+    ]
+  },
+  "balance_score": 0.0011506961126674308,
+  "source_records": 10668,
+  "included_images": 7423,
+  "target_image_counts": {
+    "train": 6360,
+    "val": 535,
+    "test": 528
+  },
+  "class_image_counts": {
+    "0": {
+      "train": 1128,
+      "val": 88,
+      "test": 88
+    },
+    "1": {
+      "train": 1108,
+      "val": 91,
+      "test": 95
+    },
+    "2": {
+      "train": 1020,
+      "val": 90,
+      "test": 88
+    },
+    "3": {
+      "train": 992,
+      "val": 89,
+      "test": 84
+    },
+    "4": {
+      "train": 1040,
+      "val": 92,
+      "test": 86
+    },
+    "5": {
+      "train": 1072,
+      "val": 85,
+      "test": 87
+    }
+  },
+  "exact_pixel_duplicate_groups": 16,
+  "conflicting_exact_duplicate_groups": 16,
+  "excluded_reason_counts": {
+    "pixel_duplicate_with_different_labels": 56,
+    "noncanonical_eval_augmentation": 3189
+  },
+  "evaluation_policy": "canonical crops only",
+  "file_materialization": "hardlink"
+}

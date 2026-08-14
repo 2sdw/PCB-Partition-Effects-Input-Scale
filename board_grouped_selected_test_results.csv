@@ -1,0 +1,17 @@
+model,imgsz,seed,checkpoint,mAP50_test,mAP50_95_test,precision_test,recall_test,status
+yolo11n,640,42,/root/autodl-tmp/runs/detect/board_grouped_pku_archpilot_clean_yolo11n_640/yolo11n_640_s42/weights/best.pt,0.5633135211126395,0.28913203467122195,0.4329004822243007,0.9178479514971096,ok
+yolo11n,640,456,/root/autodl-tmp/runs/detect/board_grouped_pku_archpilot_clean_yolo11n_640/yolo11n_640_s456/weights/best.pt,0.6022705276632904,0.3033994163936024,0.4894587923627765,0.765758541530098,ok
+yolo11n,640,1024,/root/autodl-tmp/runs/detect/board_grouped_pku_archpilot_clean_yolo11n_640/yolo11n_640_s1024/weights/best.pt,0.6430695509034076,0.3208628492491154,0.5236349713028599,0.8426898656485426,ok
+yolo26n,640,42,/root/autodl-tmp/runs/detect/board_grouped_pku_jei_pilot_yolo26n_640/yolo26n_640_s42/weights/best.pt,0.5580391727342908,0.27842205316691476,0.4642125800599086,0.8231274743374829,ok
+yolo26n,640,123,/root/autodl-tmp/runs/detect/board_grouped_pku_jei_6point_yolo26n_640/yolo26n_640_s123/weights/best.pt,0.5942996865074252,0.2984955300344448,0.4824315286470348,0.817432552030851,ok
+yolo26n,640,456,/root/autodl-tmp/runs/detect/board_grouped_pku_jei_6point_yolo26n_640/yolo26n_640_s456/weights/best.pt,0.5890288417424231,0.29704103603446136,0.4771309235021291,0.8084822186427595,ok
+yolo26n,640,789,/root/autodl-tmp/runs/detect/board_grouped_pku_jei_6point_yolo26n_640/yolo26n_640_s789/weights/best.pt,0.5887529532019627,0.297038775574053,0.49094388346946577,0.8256043282871399,ok
+yolo26n,640,1024,/root/autodl-tmp/runs/detect/board_grouped_pku_jei_6point_yolo26n_640/yolo26n_640_s1024/weights/best.pt,0.5915288339516649,0.3003439781023273,0.5050813835861891,0.798551564135548,ok
+yolo26n,960,42,/root/autodl-tmp/runs/detect/board_grouped_pku_jei_pilot_yolo26n_960/yolo26n_960_s42/weights/best.pt,0.618862751422125,0.31770325660904136,0.5146149551374644,0.8268986889164114,ok
+yolo26n,960,123,/root/autodl-tmp/runs/detect/board_grouped_pku_jei_6point_yolo26n_960/yolo26n_960_s123/weights/best.pt,0.5555554022941899,0.27566420769860656,0.49544935419324204,0.7851968201004089,ok
+yolo26n,960,456,/root/autodl-tmp/runs/detect/board_grouped_pku_jei_6point_yolo26n_960/yolo26n_960_s456/weights/best.pt,0.615499714735355,0.3169136771901099,0.49960743516066186,0.8157212841237297,ok
+yolo26n,960,789,/root/autodl-tmp/runs/detect/board_grouped_pku_jei_6point_yolo26n_960/yolo26n_960_s789/weights/best.pt,0.5603392070109438,0.2771765335747197,0.4471706332120762,0.8324351027105669,ok
+yolo26n,960,1024,/root/autodl-tmp/runs/detect/board_grouped_pku_jei_6point_yolo26n_960/yolo26n_960_s1024/weights/best.pt,0.6061202482711074,0.30031089079665574,0.5186743911673041,0.8158567405134343,ok
+yolov8n,640,42,/root/autodl-tmp/runs/detect/board_grouped_pku_archpilot_clean_yolov8n_640/yolov8n_640_s42/weights/best.pt,0.5121584290813043,0.2558499336964964,0.42676832828292705,0.9242438399429918,ok
+yolov8n,640,456,/root/autodl-tmp/runs/detect/board_grouped_pku_archpilot_clean_yolov8n_640/yolov8n_640_s456/weights/best.pt,0.5345243402317846,0.2693988954886785,0.44637998774168114,0.8276273464034953,ok
+yolov8n,640,1024,/root/autodl-tmp/runs/detect/board_grouped_pku_archpilot_clean_yolov8n_640/yolov8n_640_s1024/weights/best.pt,0.5605404367389959,0.28448435298606145,0.48357424318004316,0.8213429378642302,ok

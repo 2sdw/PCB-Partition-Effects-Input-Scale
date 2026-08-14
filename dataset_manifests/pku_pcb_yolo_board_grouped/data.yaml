@@ -1,0 +1,6 @@
+path: /root/autodl-tmp/pku_pcb_yolo_board_grouped
+train: images/train
+val: images/val
+test: images/test
+nc: 6
+names: ['missing_hole', 'mouse_bite', 'open_circuit', 'short', 'spur', 'spurious_copper']

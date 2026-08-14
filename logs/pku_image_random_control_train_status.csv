@@ -1,0 +1,11 @@
+model,imgsz,seed,status,checkpoint,mAP50_test,mAP50_95_test,precision_test,recall_test
+yolo26n,640,42,trained,/root/autodl-tmp/runs/detect/pku_image_random_control_yolo26n_yolo26n_640/yolo26n_640_s42/weights/best.pt,,,,
+yolo26n,640,123,trained,/root/autodl-tmp/runs/detect/pku_image_random_control_yolo26n_yolo26n_640/yolo26n_640_s123/weights/best.pt,,,,
+yolo26n,640,456,trained,/root/autodl-tmp/runs/detect/pku_image_random_control_yolo26n_yolo26n_640/yolo26n_640_s456/weights/best.pt,,,,
+yolo26n,640,789,trained,/root/autodl-tmp/runs/detect/pku_image_random_control_yolo26n_yolo26n_640/yolo26n_640_s789/weights/best.pt,,,,
+yolo26n,640,1024,trained,/root/autodl-tmp/runs/detect/pku_image_random_control_yolo26n_yolo26n_640/yolo26n_640_s1024/weights/best.pt,,,,
+yolo26n,960,42,trained,/root/autodl-tmp/runs/detect/pku_image_random_control_yolo26n_yolo26n_960/yolo26n_960_s42/weights/best.pt,,,,
+yolo26n,960,123,trained,/root/autodl-tmp/runs/detect/pku_image_random_control_yolo26n_yolo26n_960/yolo26n_960_s123/weights/best.pt,,,,
+yolo26n,960,456,trained,/root/autodl-tmp/runs/detect/pku_image_random_control_yolo26n_yolo26n_960/yolo26n_960_s456/weights/best.pt,,,,
+yolo26n,960,789,trained,/root/autodl-tmp/runs/detect/pku_image_random_control_yolo26n_yolo26n_960/yolo26n_960_s789/weights/best.pt,,,,
+yolo26n,960,1024,trained,/root/autodl-tmp/runs/detect/pku_image_random_control_yolo26n_yolo26n_960/yolo26n_960_s1024/weights/best.pt,,,,

@@ -1,0 +1,2 @@
+comparison,seeds,test_images,bootstrap_draws,paired_seed_mean_delta_mAP50,seed_sd_delta_mAP50,image_bootstrap_95ci_low,image_bootstrap_95ci_high,bootstrap_fraction_delta_gt_0
+YOLO26n 960 px minus 640 px,42;123;456;789;1024,528,2000,0.0069455671191908765,0.04086679652239821,-0.014452658761214923,0.025415615482343293,0.723

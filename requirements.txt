@@ -1,0 +1,7 @@
+numpy
+pandas
+Pillow
+PyYAML
+opencv-python
+torch==2.8.0
+ultralytics==8.4.66
