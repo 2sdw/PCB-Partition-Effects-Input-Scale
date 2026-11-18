@@ -1,0 +1,35 @@
+PKU DATASET INTEGRITY AND SCALE AUDIT
+========================================================================
+Dataset: /root/autodl-tmp/pku_pcb_yolo_board_grouped
+Reference scale: 600.000 px; stride: 8
+
+Split inventory:
+  train: images=6360, boxes=6360, status=found
+    val: images=535, boxes=535, status=found
+   test: images=528, boxes=528, status=found
+
+Training-only defect scales:
+  short side min : 9.0000 px
+  short side p01 : 13.0002 px
+  short side p05 : 16.0002 px
+  short side med : 24.0000 px
+  sqrt(area) med : 29.0860 px
+
+Two-cell lower screens:
+  literal short-side minimum : 1066.67 px
+  short-side 1st percentile  : 738.45 px
+  short-side 5th percentile  : 599.99 px
+
+Typical sqrt(area)-anchored 4--6 bracket:
+  [660.11, 990.17] px
+
+Cross-split audit:
+  identical file groups      : 0
+  identical decoded-pixel groups: 0
+  same-basename groups       : 0
+  dHash candidate pairs (distance <= 2): 0
+  source-ID groups crossing splits: 0
+
+IMPORTANT: a clean hash audit is not proof of source-level independence.
+A definitive audit requires the original PCB/image/template identifier for every crop.
+Detailed artifacts: /root/autodl-tmp/pku_board_grouped_audit

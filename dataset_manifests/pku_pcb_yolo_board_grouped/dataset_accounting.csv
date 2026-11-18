@@ -1,0 +1,7 @@
+stage,records,description
+distributed_augmented_collection,10668,PKU-Market-PCB-derived augmented crop distribution
+after_conflicting_decoded_pixel_duplicate_quarantine,10612,56 records in 16 conflicting decoded-pixel duplicate groups removed globally
+canonical_training_records,6360,all retained training records from six filename-derived source-board groups
+canonical_validation_records,535,canonical validation records from two held-out source-board groups
+canonical_test_records,528,canonical test records from two held-out source-board groups
+final_canonical_evaluation_subset,7423,6360 training plus 535 validation plus 528 test records

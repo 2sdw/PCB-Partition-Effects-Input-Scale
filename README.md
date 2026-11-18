@@ -9,11 +9,12 @@ The central comparison holds the retained crop inventory, allocation counts, det
 
 ## Repository contents
 
-- `dataset_manifests/`: board-grouped and matched image-random manifests, split summaries, and dataset configuration files.
+- `dataset_manifests/`: board-grouped and matched image-random manifests, split summaries, dataset configuration files, and the 10,668-to-7,423 retained-record accounting table.
 - `board_grouped_pku_export_20260727/`: per-run and aggregated validation results.
 - `board_grouped_bootstrap_ultralytics_ci/`: per-seed held-out results and paired image-bootstrap records for 960 minus 640 px under board grouping.
 - `pku_image_random_control_bootstrap_ci/`: corresponding records for the matched image-random control.
 - `evidence/run_configs_20260729.tar.gz`: archived Ultralytics `args.yaml` and `results.csv` files. Model weights are intentionally excluded; the files are grouped into one archive to keep the browser-upload package compact.
+- `evidence/board_grouped_audit_20260728/`: source-board split-integrity report and exception lists, with provenance and scope explained in its README.
 - `scripts/`: split construction, integrity audit, training/evaluation, and bootstrap scripts.
 - `logs/`: compact status and training-log evidence for the matched control.
 - `docs/`: environment and provenance notes.
@@ -50,6 +51,15 @@ The stored dataset paths in archived YAML/CSV files reflect the original compute
 6. Reconstruct held-out metrics and paired intervals with the two bootstrap scripts.
 
 Run each script with `--help` before use. Most scripts expose dataset, run-root, output, seed, and device paths as command-line arguments.
+
+The repository supports inspection of the reported split and summary results;
+it is not a self-contained reproduction of every inference or bootstrap draw.
+It does not include third-party images or annotations, trained weights,
+per-image validator records, or the 2,000 individual bootstrap draws. The
+two paired-bootstrap CSVs contain the reported aggregate contrasts and
+intervals, not the draw-level samples. Independent re-evaluation requires
+obtaining the source dataset and either the trained weights from the authors
+or retraining the declared experiments.
 
 ## Availability and rights
 

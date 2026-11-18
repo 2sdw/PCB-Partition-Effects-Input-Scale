@@ -1,0 +1,211 @@
+{
+  "dataset": "/root/autodl-tmp/pku_pcb_yolo_board_grouped",
+  "split_inventory": {
+    "train": {
+      "status": "found",
+      "image_dir": "/root/autodl-tmp/pku_pcb_yolo_board_grouped/images/train",
+      "label_dir": "/root/autodl-tmp/pku_pcb_yolo_board_grouped/labels/train",
+      "images": 6360,
+      "boxes": 6360
+    },
+    "val": {
+      "status": "found",
+      "image_dir": "/root/autodl-tmp/pku_pcb_yolo_board_grouped/images/val",
+      "label_dir": "/root/autodl-tmp/pku_pcb_yolo_board_grouped/labels/val",
+      "images": 535,
+      "boxes": 535
+    },
+    "test": {
+      "status": "found",
+      "image_dir": "/root/autodl-tmp/pku_pcb_yolo_board_grouped/images/test",
+      "label_dir": "/root/autodl-tmp/pku_pcb_yolo_board_grouped/labels/test",
+      "images": 528,
+      "boxes": 528
+    }
+  },
+  "missing_label_count": 0,
+  "malformed_file_count": 0,
+  "malformed_files": [],
+  "scale_summary": {
+    "train": {
+      "short_side_px": {
+        "n": 6360,
+        "min": 9.0,
+        "p01": 13.0002,
+        "p05": 16.0002,
+        "median": 24.0,
+        "mean": 25.882235569025156,
+        "max": 76.0002
+      },
+      "area_equiv_px": {
+        "n": 6360,
+        "min": 12.845115803292705,
+        "p01": 16.522838739151332,
+        "p05": 19.44222209522358,
+        "median": 29.086017259157362,
+        "mean": 30.552840745498887,
+        "max": 94.47213875000396
+      },
+      "long_side_px": {
+        "n": 6360,
+        "min": 15.0,
+        "p01": 18.0,
+        "p05": 21.000000000000004,
+        "median": 34.9998,
+        "mean": 37.08239154827044,
+        "max": 118.99980300000001
+      },
+      "area_px2": {
+        "n": 6360,
+        "min": 164.99699999999999,
+        "p01": 273.0042,
+        "p05": 378.00000000000006,
+        "median": 845.9964,
+        "mean": 1010.1421480816148,
+        "max": 8924.985
+      },
+      "aspect_ratio": {
+        "n": 6360,
+        "min": 1.0,
+        "p01": 1.0,
+        "p05": 1.026321191164164,
+        "median": 1.279333527218716,
+        "mean": 1.5185196412270865,
+        "max": 12.555533333333333
+      }
+    },
+    "val": {
+      "short_side_px": {
+        "n": 535,
+        "min": 9.0,
+        "p01": 10.999799999999999,
+        "p05": 12.0,
+        "median": 19.9998,
+        "mean": 20.986933457943927,
+        "max": 46.0002
+      },
+      "area_equiv_px": {
+        "n": 535,
+        "min": 11.48902084600772,
+        "p01": 13.490744974240673,
+        "p05": 15.099748342273788,
+        "median": 25.45584412271571,
+        "mean": 25.683338131125012,
+        "max": 50.29930615863404
+      },
+      "long_side_px": {
+        "n": 535,
+        "min": 12.0,
+        "p01": 13.9998,
+        "p05": 18.0,
+        "median": 30.0,
+        "mean": 32.40187177570094,
+        "max": 66.0
+      },
+      "area_px2": {
+        "n": 535,
+        "min": 131.99759999999998,
+        "p01": 182.00019996,
+        "p05": 228.0024,
+        "median": 648.0,
+        "mean": 700.5277876636261,
+        "max": 2530.02020004
+      },
+      "aspect_ratio": {
+        "n": 535,
+        "min": 1.0,
+        "p01": 1.0,
+        "p05": 1.0,
+        "median": 1.41665,
+        "mean": 1.6265823879808148,
+        "max": 4.500064286632666
+      }
+    },
+    "test": {
+      "short_side_px": {
+        "n": 528,
+        "min": 10.999799999999999,
+        "p01": 13.0002,
+        "p05": 15.0,
+        "median": 21.500100000000003,
+        "mean": 24.0492375,
+        "max": 58.9998
+      },
+      "area_equiv_px": {
+        "n": 528,
+        "min": 13.490744974240673,
+        "p01": 15.492030209110748,
+        "p05": 17.631287473144543,
+        "median": 26.832681565583414,
+        "mean": 29.047756672064878,
+        "max": 63.80428042067397
+      },
+      "long_side_px": {
+        "n": 528,
+        "min": 13.9998,
+        "p01": 16.0002,
+        "p05": 19.0002,
+        "median": 34.0002,
+        "mean": 35.98105681818182,
+        "max": 79.0002
+      },
+      "area_px2": {
+        "n": 528,
+        "min": 182.00019996,
+        "p01": 240.003,
+        "p05": 310.89793998600004,
+        "median": 719.9928,
+        "mean": 927.3329041650001,
+        "max": 4070.9862
+      },
+      "aspect_ratio": {
+        "n": 528,
+        "min": 1.0,
+        "p01": 1.0,
+        "p05": 1.0291834308196048,
+        "median": 1.3870942768111174,
+        "mean": 1.554252106898072,
+        "max": 3.93332
+      }
+    }
+  },
+  "training_only_calibration": {
+    "reference_scale_px": 600.0,
+    "stride": 8.0,
+    "worst_case_short_side_min": {
+      "defect_size_px": 9.0,
+      "two_cell_screen": 1066.6666666666667,
+      "four_cell_anchor": 2133.3333333333335,
+      "six_cell_anchor": 3200.0
+    },
+    "robust_short_side_p01": {
+      "defect_size_px": 13.0002,
+      "two_cell_screen": 738.450177689574,
+      "four_cell_anchor": 1476.900355379148,
+      "six_cell_anchor": 2215.350533068722
+    },
+    "robust_short_side_p05": {
+      "defect_size_px": 16.0002,
+      "two_cell_screen": 599.9925000937488,
+      "four_cell_anchor": 1199.9850001874977,
+      "six_cell_anchor": 1799.9775002812466
+    },
+    "typical_area_equivalent_median": {
+      "defect_size_px": 29.086017259157362,
+      "two_cell_screen": 330.0555010493079,
+      "four_cell_anchor": 660.1110020986158,
+      "six_cell_anchor": 990.1665031479237
+    }
+  },
+  "integrity_audit": {
+    "cross_split_identical_file_groups": 0,
+    "cross_split_identical_pixel_groups": 0,
+    "cross_split_same_basename_groups": 0,
+    "cross_split_near_duplicate_candidate_pairs": 0,
+    "near_duplicate_output_truncated": false,
+    "dhash_max_distance": 2,
+    "source_group_regex": "(?:^|_)(light_[0-9]{2})_",
+    "cross_split_source_group_count": 0,
+    "warning": "A clean hash audit does not prove source-level independence. If 10,668 crops were derived from fewer original PCB images, original-image or PCB identifiers are still required for a definitive grouped-split audit."
+  }
+}
