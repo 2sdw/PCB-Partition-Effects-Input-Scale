@@ -1,4 +1,5 @@
 # Partition Effects in Multi-Seed Input-Scale Evaluation for YOLO-Based PCB Defect Detection
+
 ## JEI major revision
 
 The reproducibility package for the revised manuscript is available in
@@ -69,6 +70,6 @@ or retraining the declared experiments.
 
 ## Availability and rights
 
-This repository is being assembled as a private peer-review evidence package. No licence is asserted in v0.1. See `RIGHTS_AND_LICENSE_STATUS.md` and `DATA_AVAILABILITY_DRAFT.md` before making the repository public or archiving a release.
+Use the versioned release linked above for the revised manuscript. The original PKU-Market-PCB images and annotations are available from the dataset provider. See `RIGHTS_AND_LICENSE_STATUS.md` for reuse information. The `DATA_AVAILABILITY_DRAFT.md` file records the original submission-stage draft.
 
 
