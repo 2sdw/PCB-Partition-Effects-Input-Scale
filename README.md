@@ -1,4 +1,10 @@
 # Partition Effects in Multi-Seed Input-Scale Evaluation for YOLO-Based PCB Defect Detection
+## JEI major revision
+
+The reproducibility package for the revised manuscript is available in
+[release `jei-revision-v1`](https://github.com/2sdw/PCB-Partition-Effects-Input-Scale/releases/tag/jei-revision-v1).
+Download `JEI_Reproducibility_20261205.zip` from the release assets.
+The files in the repository retain the original submission's reproducibility materials.
 
 This repository contains the derived data, split manifests, run configurations, audit scripts, and bootstrap records supporting the manuscript of the same title, currently under review at the *Journal of Electronic Imaging*.
 
